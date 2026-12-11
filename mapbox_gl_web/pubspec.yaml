@@ -24,7 +24,7 @@ dependencies:
   mapbox_gl_dart:
     git:
       url: https://github.com/MichaelOrpheo/mapbox-gl-dart.git
-      ref: 2837fad21dc528b077b36417381b8aaec64893d8
+      ref: bc1d37f97ca94780e5f8a4fb5e3a5b55825dabd6
   image: '>=3.0.0 <5.0.0'
   web: ^1.0.0
 
